@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MassageBooking\\MassageBooking.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EDE3B6AC-9766-47EC-AD39-61E31017F211}|MassageBooking.Web\\MassageBooking.Web.csproj|d:\\massagebooking\\massagebooking.api\\massagebooking.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EDE3B6AC-9766-47EC-AD39-61E31017F211}|MassageBooking.Web\\MassageBooking.Web.csproj|solutionrelative:massagebooking.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|d:\\massagebooking\\massagebooking.api\\massagebooking.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|solutionrelative:massagebooking.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 130,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MassageBooking.Web\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MassageBooking.Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T12:48:30.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MassageBooking.Api\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MassageBooking.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T12:48:06.073Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
