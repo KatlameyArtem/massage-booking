@@ -31,3 +31,4 @@ D:\MassageBooking\MassageBooking.Api\MassageBooking.Web\obj\Debug\net8.0\refint\
 D:\MassageBooking\MassageBooking.Api\MassageBooking.Web\obj\Debug\net8.0\MassageBooking.Web.pdb
 D:\MassageBooking\MassageBooking.Api\MassageBooking.Web\obj\Debug\net8.0\MassageBooking.Web.genruntimeconfig.cache
 D:\MassageBooking\MassageBooking.Api\MassageBooking.Web\obj\Debug\net8.0\ref\MassageBooking.Web.dll
+D:\MassageBooking\MassageBooking.Api\MassageBooking.Web\obj\Debug\net8.0\MassageBooking.Web.sourcelink.json

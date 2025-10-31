@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "D:\\MassageBooking\\MassageBooking.Api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EDE3B6AC-9766-47EC-AD39-61E31017F211}|MassageBooking.Web\\MassageBooking.Web.csproj|d:\\massagebooking\\massagebooking.api\\massagebooking.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{EDE3B6AC-9766-47EC-AD39-61E31017F211}|MassageBooking.Web\\MassageBooking.Web.csproj|solutionrelative:massagebooking.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|d:\\massagebooking\\massagebooking.api\\massagebooking.api\\domain\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|solutionrelative:massagebooking.api\\domain\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|d:\\massagebooking\\massagebooking.api\\massagebooking.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|solutionrelative:massagebooking.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|d:\\massagebooking\\massagebooking.api\\massagebooking.api\\infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|solutionrelative:massagebooking.api\\infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|d:\\massagebooking\\massagebooking.api\\massagebooking.api\\domain\\entities\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|solutionrelative:massagebooking.api\\domain\\entities\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|d:\\massagebooking\\massagebooking.api\\massagebooking.api\\massagebooking.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|solutionrelative:massagebooking.api\\massagebooking.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|d:\\massagebooking\\massagebooking.api\\massagebooking.api\\domain\\entities\\workinghour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0280C173-2F6F-47D5-ADD2-3AB9982A3040}|MassageBooking.Api\\MassageBooking.Api.csproj|solutionrelative:massagebooking.api\\domain\\entities\\workinghour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,32 +30,71 @@
       "DocumentGroups": [
         {
           "DockedWidth": 130,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Web\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "MassageBooking.Web\\Properties\\launchSettings.json",
-              "ToolTip": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Web\\Properties\\launchSettings.json",
-              "RelativeToolTip": "MassageBooking.Web\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-25T12:48:30.564Z",
+              "DocumentIndex": 3,
+              "Title": "MassageBooking.Api.csproj",
+              "DocumentMoniker": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\MassageBooking.Api.csproj",
+              "RelativeDocumentMoniker": "MassageBooking.Api\\MassageBooking.Api.csproj",
+              "ToolTip": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\MassageBooking.Api.csproj",
+              "RelativeToolTip": "MassageBooking.Api\\MassageBooking.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T18:14:32.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Service.cs",
+              "DocumentMoniker": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\Domain\\Entities\\Service.cs",
+              "RelativeDocumentMoniker": "MassageBooking.Api\\Domain\\Entities\\Service.cs",
+              "ToolTip": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\Domain\\Entities\\Service.cs",
+              "RelativeToolTip": "MassageBooking.Api\\Domain\\Entities\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T10:28:45.805Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "MassageBooking.Api\\Properties\\launchSettings.json",
-              "ToolTip": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\Properties\\launchSettings.json",
-              "RelativeToolTip": "MassageBooking.Api\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-25T12:48:06.073Z",
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MassageBooking.Api\\Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MassageBooking.Api\\Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:13:23.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\Domain\\Entities\\Appointment.cs",
+              "RelativeDocumentMoniker": "MassageBooking.Api\\Domain\\Entities\\Appointment.cs",
+              "ToolTip": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\Domain\\Entities\\Appointment.cs",
+              "RelativeToolTip": "MassageBooking.Api\\Domain\\Entities\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T09:53:15.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WorkingHour.cs",
+              "DocumentMoniker": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\Domain\\Entities\\WorkingHour.cs",
+              "RelativeDocumentMoniker": "MassageBooking.Api\\Domain\\Entities\\WorkingHour.cs",
+              "ToolTip": "D:\\MassageBooking\\MassageBooking.Api\\MassageBooking.Api\\Domain\\Entities\\WorkingHour.cs",
+              "RelativeToolTip": "MassageBooking.Api\\Domain\\Entities\\WorkingHour.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T09:48:13.096Z",
               "EditorCaption": ""
             }
           ]
