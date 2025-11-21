@@ -1,0 +1,16 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace MassageBooking.Api.Api.DTOs.Therapists
+{
+    public class TherapistCreateDto
+    {
+        [Required]
+        [StringLength(100,ErrorMessage ="Имя должно содержать меньше 100 символов")]
+        public string FullName { get; set; } = string.Empty;
+        [StringLength(15,ErrorMessage ="Телефон содержать меньше 15 цифр")]
+        public string? Phone { get; set; }
+        public string? Specialization {  get; set; }
+        [Required]
+        public bool IsActive { get; set; }
+    }
+}

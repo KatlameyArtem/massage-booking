@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# User files
+*.user
+*.suo
+*.userosscache
+
+# Others
+*.log
+*.dbmdl
+*.db
+*.bak
